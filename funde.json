@@ -1,11 +1,26 @@
 {
   "status": {
-    "letzterLauf": "2026-12-15",
+    "letzterLauf": "2026-12-16",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "13 Suchen (6 zu Turnieren, 7 zu Showact-Möglichkeiten) ergaben keine neuen belegten Termine. Turniere nicht aufgenommen: keine weiteren Männerballett-Turniere 2027 in Kreis Düren, Heinsberg, Städteregion Aachen, Rhein-Erft oder Mönchengladbach/Grevenbroich gefunden (Biersdorf 2026 vergangen/zu weit, Showtanzspektakel Aachen 28.11.2026 vergangen). Showact-Möglichkeiten nicht aufgenommen: Sitzung KG Sonn Männ Wegberg (2027 noch kein Termin veröffentlicht, 2026 war 07.02.), Düren-Partys (Birkesdorf, Dorint) ohne Showtanz-Hinweis, Kölner Sitzungen (zu weit); keine Aufrufe 'Showact gesucht' gefunden."
+    "notiz": "15 Suchen (7 zu Turnieren, 8 zu Showact-Möglichkeiten). Turniere: keine neuen Männerballett-Turniere 2027 in der Region gefunden (Showtanzspektakel Aachen 28.11.2026 und Biersdorf vergangen bzw. zu weit). Showact-Möglichkeiten nicht aufgenommen: Weiberfastnacht-Partys Übach-Palenberg und Düren (kein Showtanz-Hinweis), Fidelio-Mädchensitzung Elsdorf 16.01.2027 (reine Frauensitzung), Kölner und Mainzer Sitzungen (zu weit); keine Aufrufe 'Showact gesucht' gefunden."
   },
   "funde": [
+    {
+      "id": "2027-01-09-maennerballett-rurich",
+      "name": "6. Ruricher Männerballettturnierparty",
+      "datum": "2027-01-09",
+      "zeit": "19:11",
+      "ort": "Bürgersaal Rurich, Hückelhoven-Rurich",
+      "veranstalter": "Ruricher Karnevalsverein Rurblümchen e.V. 1949",
+      "art": "Turnier",
+      "fahrzeit": 25,
+      "gebuehr": "25,00 €",
+      "status": "Angemeldet",
+      "quelle": "",
+      "hinweis": "Einlass 18:00 Uhr, Auslosung der Startreihenfolge 18:30 Uhr, Beginn 19:11 Uhr. Max. 8 Männerballetts. Startgebühr 25 € auf das Vereinskonto (Volksbank Heinsberg, IBAN DE33 3706 9412 5501 2450 13) unter Angabe des Namens. Anmeldung per Formular an info@rurbluemchen.de, 0171/2655383.",
+      "gefunden": "2026-11-24"
+    },
     {
       "id": "2027-01-15-boese-buben-sitzung-eschweiler",
       "art": "Gastauftritt",
@@ -61,6 +76,20 @@
       "hinweis": "Eigene Sitzung der Jubiläumssession 2026/27. Termin laut Instagram-Programm des Vereins. Ob Gastgruppen auftreten, müsstet ihr anfragen. Halle und Beginn sind nicht genannt."
     },
     {
+      "id": "2027-02-05-jeck-op-em-land-niederaussem",
+      "name": "Jeck op em Land (Karnevalsparty, Premiere)",
+      "datum": "2027-02-05",
+      "zeit": "19:00",
+      "ort": "Festhalle Niederaußem, Dormagener Straße 11, Bergheim",
+      "veranstalter": "Rote Husaren Manheim e.V. (laut Listing)",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "18 € (Vorverkauf)",
+      "quelle": "https://www.regioactive.de/party/jeck-op-em-land-bergheim-2027-02-05-zwLg7BBYKb",
+      "hinweis": "Karnevalsparty mit Showtanz-/Traditionsauftritt der Roten Husaren Manheim, Kinderparty ab 16 Uhr. Ob weitere Showacts gesucht werden, müsstet ihr beim Veranstalter anfragen; Angaben stammen nur aus einem Veranstaltungslisting.",
+      "gefunden": "2026-12-16"
+    },
+    {
       "art": "Gastauftritt",
       "fahrzeit": 25,
       "gefunden": "2026-11-19",
@@ -113,21 +142,6 @@
       "quelle": "",
       "hinweis": "Plakat des Vereins: Einlass 19 Uhr, Eintritt frei. Anmeldung für Gruppen über den QR-Code auf dem Plakat. Das Turnier ist erst in der Session 2027/28.",
       "gefunden": "2026-11-21"
-    },
-    {
-      "id": "2027-01-09-maennerballett-rurich",
-      "name": "6. Ruricher Männerballettturnierparty",
-      "datum": "2027-01-09",
-      "zeit": "19:11",
-      "ort": "Bürgersaal Rurich, Hückelhoven-Rurich",
-      "veranstalter": "Ruricher Karnevalsverein Rurblümchen e.V. 1949",
-      "art": "Turnier",
-      "fahrzeit": 25,
-      "gebuehr": "25,00 €",
-      "status": "Angemeldet",
-      "quelle": "",
-      "hinweis": "Einlass 18:00 Uhr, Auslosung der Startreihenfolge 18:30 Uhr, Beginn 19:11 Uhr. Max. 8 Männerballetts. Startgebühr 25 € auf das Vereinskonto (Volksbank Heinsberg, IBAN DE33 3706 9412 5501 2450 13) unter Angabe des Namens. Anmeldung per Formular an info@rurbluemchen.de, 0171/2655383.",
-      "gefunden": "2026-11-24"
     }
   ]
 }
