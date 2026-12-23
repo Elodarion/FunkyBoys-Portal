@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2026-12-22",
+    "letzterLauf": "2026-12-23",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: keine neuen in der Region gefunden. Showact-Möglichkeiten: neue Angaben beruhen auf Suchauszügen (Seiten ließen sich nicht öffnen, bitte vor Anfrage prüfen); nicht aufgenommen u. a. KG Sonn Männ, KG Bocket, Rheinfreunde 1845 und Disternich (Ort bzw. Beleg unklar), reine Partys und Kölner Sitzungen."
+    "notiz": "Turniere: keine neuen in der Region gefunden. Showact-Möglichkeiten: neue Angaben beruhen auf Suchauszügen (Seiten ließen sich nicht öffnen, bitte vor Anfrage prüfen); nicht aufgenommen u. a. reine Partys, Kölner Termine, Dom-Esch (zu weit), Prinzengarde Zülpich und Übach-Palenberg (Art bzw. Beleg unklar)."
   },
   "funde": [
     {
@@ -20,6 +20,34 @@
       "quelle": "",
       "hinweis": "Einlass 18:00 Uhr, Auslosung der Startreihenfolge 18:30 Uhr, Beginn 19:11 Uhr. Max. 8 Männerballetts. Startgebühr 25 € auf das Vereinskonto (Volksbank Heinsberg, IBAN DE33 3706 9412 5501 2450 13) unter Angabe des Namens. Anmeldung per Formular an info@rurbluemchen.de, 0171/2655383.",
       "gefunden": "2026-11-24"
+    },
+    {
+      "id": "2027-01-09-galasitzung-scharwache-eschweiler",
+      "name": "Große Gala-Sitzung der Eschweiler Scharwache",
+      "datum": "2027-01-09",
+      "zeit": "18:45",
+      "ort": "Festhalle Dürwiß, Eschweiler",
+      "veranstalter": "Eschweiler Scharwache 1882 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://www.scharwache.de/veranstaltungen/gro%C3%9Fe-gala-sitzung.html",
+      "hinweis": "Angaben aus Suchauszug. Einlass 18:00 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-09-gala-kostuemsitzung-funkengarde-alsdorf",
+      "name": "Gala-Kostümsitzung der KG Funkengarde Alsdorf",
+      "datum": "2027-01-09",
+      "zeit": "20:00",
+      "ort": "Stadthalle Alsdorf",
+      "veranstalter": "KG Funkengarde Alsdorf 1971 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://stadthalle-alsdorf.de/veranstaltungen/",
+      "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
     },
     {
       "id": "2027-01-10-herrensitzung-venroder-wenk",
@@ -75,6 +103,34 @@
       "quelle": "https://prinzengarde-dueren.de/termine",
       "hinweis": "Damensitzung laut Terminliste (Suchauszug). Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-01-15-herrensitzung-hei-on-klei-gerichhausen",
+      "name": "Herrensitzung Wegberg-Gerichhausen",
+      "datum": "2027-01-15",
+      "zeit": "20:00",
+      "ort": "Festzelt „Zum Ottenhof“, Wegberg-Gerichhausen",
+      "veranstalter": "Dorfgemeinschaft Hei on Klei e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://www.heionklei.de/karneval/herrensitzung/",
+      "hinweis": "Angaben aus Suchauszug. Programm mit Tanzgruppen, Einlass 19 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-15-kostuemsitzung-1-ulk-hehlrath",
+      "name": "1. Kostümsitzung der KG ULK Hehlrath",
+      "datum": "2027-01-15",
+      "zeit": "20:11",
+      "ort": "Festhalle Kinzweiler, Eschweiler",
+      "veranstalter": "KG ULK 1897 Hehlrath",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://www.ulk-hehlrath.de/veranstaltungen/1-kostuemsitzung-2027",
+      "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
     },
     {
       "id": "2027-01-16-kostuemsitzung-baermer-sandhase",
@@ -161,6 +217,48 @@
       "gefunden": "2026-12-22"
     },
     {
+      "id": "2027-01-16-kostuemsitzung-2-ulk-hehlrath",
+      "name": "2. Kostümsitzung der KG ULK Hehlrath",
+      "datum": "2027-01-16",
+      "zeit": "20:11",
+      "ort": "Festhalle Kinzweiler, Eschweiler",
+      "veranstalter": "KG ULK 1897 Hehlrath",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://www.ulk-hehlrath.de/veranstaltungen/2-kostuemsitzung-2027",
+      "hinweis": "Angaben aus Suchauszug. Im Programm ist auch eine Gast-KG genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-16-daemmerschoppen-kg-bocket",
+      "name": "Dämmerschoppen der KG Boggeder Jröne",
+      "datum": "2027-01-16",
+      "zeit": "16:00",
+      "ort": "Waldfeucht-Bocket",
+      "veranstalter": "KG Boggeder Jröne e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "http://kg-bocket.com/veranstaltungen/",
+      "hinweis": "Angaben aus Suchauszug. Befreundete Gesellschaften mit ihren Tanzgruppen werden erwartet; Halle nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-16-kostuemsitzung-kg-schaufenberg",
+      "name": "Kostümsitzung der KG Schaufenberg",
+      "datum": "2027-01-16",
+      "zeit": "",
+      "ort": "Stadthalle Alsdorf",
+      "veranstalter": "KG Schaufenberg 1937 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://www.kg-schaufenberg.de/termine.html",
+      "hinweis": "Angaben aus Suchauszug. Datum und Uhrzeit werden uneinheitlich genannt (Verein: 16.01., 18 oder 19 Uhr; andere Angaben 13.01. bzw. 23.01.), bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
       "name": "Kostümsitzung der KG ULK Jülich",
       "datum": "2027-01-17",
@@ -173,6 +271,20 @@
       "quelle": "https://kgulk-juelich.de/termine",
       "hinweis": "Einlass 14:45 Uhr, Vorverkauf läuft; eine andere Vereinsseite nennt 15:50 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-01-19-damensitzung-ulk-hehlrath",
+      "name": "Damensitzung der KG ULK Hehlrath",
+      "datum": "2027-01-19",
+      "zeit": "",
+      "ort": "Festhalle Weisweiler, Eschweiler",
+      "veranstalter": "KG ULK 1897 Hehlrath",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://www.ulk-hehlrath.de/veranstaltungen/damensitzung-2027",
+      "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
     },
     {
       "id": "2027-01-22-heistern-duck-las-showtanzturnier",
@@ -286,6 +398,34 @@
       "gefunden": "2026-12-22"
     },
     {
+      "id": "2027-01-23-galasitzung-wuermer-wenk",
+      "name": "Galasitzung der KG Würmer Wenk",
+      "datum": "2027-01-23",
+      "zeit": "16:49",
+      "ort": "Bürgerhalle Würm, Klosterstraße 11, Geilenkirchen",
+      "veranstalter": "KG „Würmer Wenk“ e.V. 1949",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://wuermerwenk.de/veranstaltungen/",
+      "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-23-kappensitzung-1-kg-bocket",
+      "name": "1. Kappensitzung der KG Boggeder Jröne",
+      "datum": "2027-01-23",
+      "zeit": "19:11",
+      "ort": "Waldfeucht-Bocket",
+      "veranstalter": "KG Boggeder Jröne e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://kg-bocket.com/kappensitzungen/",
+      "hinweis": "Angaben aus Suchauszug. Halle nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
       "id": "2027-01-24-biwak-hueckelhoven",
       "name": "Biwak der Hückelhovener Karnevalsgesellschaft",
       "datum": "2027-01-24",
@@ -312,6 +452,34 @@
       "quelle": "https://gkv-geilenkirchen.de/",
       "hinweis": "Karten 18 € beim Verein (info@gkv-geilenkirchen.de). Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-01-29-kostuemsitzung-hjk-zuelpich",
+      "name": "Kostümsitzung der Hovener Jungkarnevalisten",
+      "datum": "2027-01-29",
+      "zeit": "20:00",
+      "ort": "Forum Zülpich, Blayer Straße 20",
+      "veranstalter": "Hovener Jungkarnevalisten Zülpich 1963 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://hjk-zuelpich.de/event/kostuemsitzung-der-hovener-jungkarnevalisten-zuelpich-von-1963-e-v/",
+      "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-29-maedchensitzung-mausbach",
+      "name": "Mädchensitzung Stolberg-Mausbach",
+      "datum": "2027-01-29",
+      "zeit": "19:30",
+      "ort": "Festzelt Rektor-Soldierer-Weg, Stolberg-Mausbach",
+      "veranstalter": "Mausbacher KG Löstige Wölleklös e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://eventfrog.de/de/p/fasnacht-fasching-karneval/sitzung/maedchensitzung-2027-7502949681435001457.html",
+      "hinweis": "Angaben aus Suchauszug. Im Programm stehen Männerballette und weitere Gasttänzer; Teilnahme beim Verein anfragen.",
+      "gefunden": "2026-12-23"
     },
     {
       "id": "2027-01-30-sitzungsparty-moenchengladbach",
@@ -356,6 +524,20 @@
       "gefunden": "2026-12-22"
     },
     {
+      "id": "2027-01-30-kappensitzung-2-kg-bocket",
+      "name": "2. Kappensitzung der KG Boggeder Jröne",
+      "datum": "2027-01-30",
+      "zeit": "19:11",
+      "ort": "Waldfeucht-Bocket",
+      "veranstalter": "KG Boggeder Jröne e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://kg-bocket.com/kappensitzungen/",
+      "hinweis": "Angaben aus Suchauszug. Halle nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
+    },
+    {
       "id": "2027-01-31-herrensitzung-dueren",
       "name": "Herrensitzung in Düren",
       "datum": "2027-01-31",
@@ -382,6 +564,20 @@
       "quelle": "https://kg-rurbluemchen.de/Aktuelles%20-%20Termine/Termin%C3%BCbersicht.html",
       "hinweis": "Einlass 14:15 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-01-31-kostuemsitzung-prinzengarde-alsdorf",
+      "name": "Kostümsitzung mit Kaffee und Kuchen der Prinzengarde Alsdorf",
+      "datum": "2027-01-31",
+      "zeit": "15:30",
+      "ort": "Stadthalle Alsdorf",
+      "veranstalter": "KG Prinzengarde Alsdorf 1950 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://www.wir-sind-alsdorf.de/event/kostuemsitzung-mit-kaffee-und-kuchen-der-kg-prinzengarde-alsdorf/",
+      "hinweis": "Angaben aus Suchauszug. Laut Quelle ohne bezahlte Künstler. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
     },
     {
       "id": "2027-02-05-jeck-op-em-land-niederaussem",
@@ -437,6 +633,20 @@
       "quelle": "https://www.regioactive.de/events/16272/erkelenz/veranstaltungen-party-konzerte",
       "hinweis": "Kostümsitzung laut Veranstaltungskalender (Uhrzeit dort uneinheitlich). Ob Gastgruppen auftreten, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-17"
+    },
+    {
+      "id": "2027-02-07-karnevalssitzung-sonn-maenn-wegberg",
+      "name": "Karnevalssitzung der KG Sonn Männ",
+      "datum": "2027-02-07",
+      "zeit": "",
+      "ort": "Forum Wegberg",
+      "veranstalter": "KG Sonn Männ 1951 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://www.sonn-maenn.de/veranstaltung/karnevalssitzung-2027/",
+      "hinweis": "Angaben aus Suchauszug. Einlass 18 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-23"
     },
     {
       "art": "Gastauftritt",
