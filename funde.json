@@ -1,11 +1,25 @@
 {
   "status": {
-    "letzterLauf": "2026-12-23",
+    "letzterLauf": "2026-12-24",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: keine neuen in der Region gefunden. Showact-Möglichkeiten: neue Angaben beruhen auf Suchauszügen (Seiten ließen sich nicht öffnen, bitte vor Anfrage prüfen); nicht aufgenommen u. a. reine Partys, Kölner Termine, Dom-Esch (zu weit), Prinzengarde Zülpich und Übach-Palenberg (Art bzw. Beleg unklar)."
+    "notiz": "Turniere: 2 neue (Güsten, Eschweiler); sonst nur weit entfernte Turniere gefunden. Showact-Möglichkeiten: Angaben aus Suchauszügen (Seiten ließen sich nicht öffnen, bitte prüfen); nicht aufgenommen u. a. reine Partys, Kindersitzungen, Kölner Termine und Unbelegtes (Katzem, Langerwehe Auftaktsitzung)."
   },
   "funde": [
+    {
+      "id": "2027-01-08-herrensitzung-kg-vicht",
+      "name": "Herrensitzung der KG Vicht",
+      "datum": "2027-01-08",
+      "zeit": "",
+      "ort": "Stolberg-Vicht",
+      "veranstalter": "KG 1935 Vicht",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://kg-vicht.de/",
+      "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
+    },
     {
       "id": "2027-01-09-maennerballett-rurich",
       "name": "6. Ruricher Männerballettturnierparty",
@@ -48,6 +62,20 @@
       "quelle": "https://stadthalle-alsdorf.de/veranstaltungen/",
       "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-09-damensitzung-noervenich",
+      "name": "Damensitzung der KG Fidele Jonge Nörvenich",
+      "datum": "2027-01-09",
+      "zeit": "15:00",
+      "ort": "Sporthalle Kastanienweg, Nörvenich",
+      "veranstalter": "KG Fidele Jonge Nörvenich",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug einer Terminübersicht, Termin beim Verein prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
     },
     {
       "id": "2027-01-10-herrensitzung-venroder-wenk",
@@ -259,6 +287,34 @@
       "gefunden": "2026-12-23"
     },
     {
+      "id": "2027-01-16-maennerballett-meisterschaft-guesten",
+      "name": "Männerballett-Meisterschaft der KG Schnapskännchen",
+      "datum": "2027-01-16",
+      "zeit": "18:30",
+      "ort": "Festzelt am Sandweg, Jülich-Güsten",
+      "veranstalter": "KG Schnapskännchen 1936 e.V.",
+      "art": "Turnier",
+      "fahrzeit": 5,
+      "gebuehr": "",
+      "quelle": "https://www.kg-schnapskaennchen.de/event/maennerballett-meisterschaft/",
+      "hinweis": "Männerballett-Turnier direkt in Güsten. Angaben aus Suchauszug; Anmeldeschluss und freie Startplätze nicht genannt, bitte schnell beim Verein fragen.",
+      "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-16-stonn-op-un-danz-vicht",
+      "name": "Stonn op un Danz der KG Vicht",
+      "datum": "2027-01-16",
+      "zeit": "",
+      "ort": "Stolberg-Vicht",
+      "veranstalter": "KG 1935 Vicht",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://kg-vicht.de/",
+      "hinweis": "Angaben aus Suchauszug. Abend mit Bühnenprogramm, Tanz und Party. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
+    },
+    {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
       "name": "Kostümsitzung der KG ULK Jülich",
       "datum": "2027-01-17",
@@ -426,6 +482,48 @@
       "gefunden": "2026-12-23"
     },
     {
+      "id": "2027-01-23-kostuemsitzung-koslar",
+      "name": "Kostümsitzung der GKG Fidele Brüder Koslar",
+      "datum": "2027-01-23",
+      "zeit": "18:00",
+      "ort": "Bürgerhalle Koslar, Jülich-Koslar",
+      "veranstalter": "GKG Fidele Brüder Koslar",
+      "art": "Gastauftritt",
+      "fahrzeit": 10,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug einer Terminübersicht, Termin beim Verein prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-23-kostuemsitzung-schnapskaennchen",
+      "name": "Kostümsitzung der KG Schnapskännchen",
+      "datum": "2027-01-23",
+      "zeit": "17:00",
+      "ort": "Festzelt am Sandweg, Jülich-Güsten",
+      "veranstalter": "KG Schnapskännchen 1936 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 5,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug einer Terminübersicht, Termin beim Verein prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-23-karnevalssitzung-neuenhausen",
+      "name": "Karnevalssitzung in Neuenhausen (1. Termin)",
+      "datum": "2027-01-23",
+      "zeit": "18:11",
+      "ort": "Schützenhaus, Bruchstraße 21, Grevenbroich-Neuenhausen",
+      "veranstalter": "laut Kalender der Bruderschaft Neuenhausen",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://www.bruderschaft-neuenhausen.de/kalender/kategorie/bruderschafts-veranstaltung/",
+      "hinweis": "Angaben aus Suchauszug; Veranstalter und Programm nicht näher genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
+    },
+    {
       "id": "2027-01-24-biwak-hueckelhoven",
       "name": "Biwak der Hückelhovener Karnevalsgesellschaft",
       "datum": "2027-01-24",
@@ -438,6 +536,34 @@
       "quelle": "http://www.hkg-ole.de/termine/biwak/",
       "hinweis": "Eintritt frei, Tanzcorps im Programm; Ansprechpartner fürs Biwak: biwak@hkg-ole.de. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-01-24-damensitzung-sueggerather-spaetlese",
+      "name": "Damensitzung der Süggerather Spätlese",
+      "datum": "2027-01-24",
+      "zeit": "",
+      "ort": "Aula der Realschule, Geilenkirchen",
+      "veranstalter": "Karnevalsfreunde Süggerather Spätlese e.V. 1971",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://www.sueggeratherspaetlese.de/veranstaltungen",
+      "hinweis": "Angaben aus Suchauszug. In früheren Jahren mit Showtanz. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-27-seniorensitzung-dueren",
+      "name": "Seniorensitzung im Haus der Stadt Düren",
+      "datum": "2027-01-27",
+      "zeit": "17:00",
+      "ort": "Haus der Stadt, Düren",
+      "veranstalter": "Stadt Düren und Festkomitee Dürener Karneval",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://www.biggis-kinderseite.de/karnevalssitzung-fuer-seniorinnen-und-senioren-in-dueren/",
+      "hinweis": "Angaben aus Suchauszug, Termin bitte prüfen. Programm vor allem durch Karnevalsgesellschaften; Auftritt beim Festkomitee anfragen.",
+      "gefunden": "2026-12-24"
     },
     {
       "id": "2027-01-29-sitzung-gkv-geilenkirchen",
@@ -536,6 +662,20 @@
       "quelle": "https://kg-bocket.com/kappensitzungen/",
       "hinweis": "Angaben aus Suchauszug. Halle nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-30-karnevalssitzung-neuenhausen",
+      "name": "Karnevalssitzung in Neuenhausen (2. Termin)",
+      "datum": "2027-01-30",
+      "zeit": "18:11",
+      "ort": "Schützenhaus, Bruchstraße 21, Grevenbroich-Neuenhausen",
+      "veranstalter": "laut Kalender der Bruderschaft Neuenhausen",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://www.bruderschaft-neuenhausen.de/kalender/kategorie/bruderschafts-veranstaltung/",
+      "hinweis": "Angaben aus Suchauszug; Veranstalter und Programm nicht näher genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-24"
     },
     {
       "id": "2027-01-31-herrensitzung-dueren",
@@ -660,6 +800,20 @@
       "datum": "2027-02-08",
       "name": "Rosenmontagszug mit After-Zoch-Party der KG Ahle Hoot",
       "hinweis": "Rosenmontag laut Instagram-Programm. Ob ein Bühnenprogramm für Gastgruppen geplant ist, müsstet ihr anfragen."
+    },
+    {
+      "id": "2027-02-21-freundschaftsturnier-prinzengilde-bergrath",
+      "name": "28. Freundschaftstanzturnier & Stadtmeisterschaft Eschweiler",
+      "datum": "2027-02-21",
+      "zeit": "09:00",
+      "ort": "Festhalle Dürwiß, Stresemannstraße 2, Eschweiler",
+      "veranstalter": "KG Prinzengilde 1947 Eschweiler-Bergrath e.V.",
+      "art": "Turnier",
+      "fahrzeit": 25,
+      "gebuehr": "11,00 € je Kategorie",
+      "quelle": "https://prinzengilde.de/event/28-freundschaftstanzturnier-22-stadtmeisterschaft-in-den-karneval-taenzen/",
+      "hinweis": "Kategorie Männerballett ab 16 Jahren laut Suchauszug, bitte in der Ausschreibung prüfen. Meldung bis 10.02.2027 an anmeldung_tanzturnier@prinzengilde.de; Start unter dem Namen eines Karnevalsvereins.",
+      "gefunden": "2026-12-24"
     },
     {
       "id": "2027-02-27-bvdm-nordwestdeutsche-meisterschaft-oberbruch",
