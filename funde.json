@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2026-12-24",
+    "letzterLauf": "2026-12-25",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: 2 neue (Güsten, Eschweiler); sonst nur weit entfernte Turniere gefunden. Showact-Möglichkeiten: Angaben aus Suchauszügen (Seiten ließen sich nicht öffnen, bitte prüfen); nicht aufgenommen u. a. reine Partys, Kindersitzungen, Kölner Termine und Unbelegtes (Katzem, Langerwehe Auftaktsitzung)."
+    "notiz": "Turniere: 1 neues (Cordula-Cup Langerwehe); sonst nur weit entfernte oder BDK-Turniere (Grenzland-Tanzturnier Düren). Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. Sitzungen am 03.01. mit festem Starprogramm (Brander Stiere, Oberembt), Partys, Kindersitzungen, Proklamationen, Kölner Termine und Unbelegtes (z. B. Festzelt Baesweiler)."
   },
   "funde": [
     {
@@ -76,6 +76,20 @@
       "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
       "hinweis": "Angaben aus Suchauszug einer Terminübersicht, Termin beim Verein prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-09-galasitzung-kg-lichtenbusch",
+      "name": "Galasitzung & Proklamation der KG Grün-Weiss Lichtenbusch",
+      "datum": "2027-01-09",
+      "zeit": "19:15",
+      "ort": "Saal Kessel, Aachen-Lichtenbusch",
+      "veranstalter": "KG Grün-Weiss Lichtenbusch",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://www.aachenerkarneval.de/termine/galasitzung-lichtenbusch/",
+      "hinweis": "Proklamationssitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
     },
     {
       "id": "2027-01-10-herrensitzung-venroder-wenk",
@@ -315,6 +329,48 @@
       "gefunden": "2026-12-24"
     },
     {
+      "id": "2027-01-16-veedelssitzung-kg-wenkbuelle",
+      "name": "Veedelssitzung op dr Eck der KG De Wenkbülle",
+      "datum": "2027-01-16",
+      "zeit": "19:11",
+      "ort": "Bürgerhaus Donnerberg, Höhenstr. 80, Stolberg",
+      "veranstalter": "KG De Wenkbülle 1952 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://karnevalskomitee-stolberg.de/event/veedelssitzung-op-dr-eck-der-kg-de-wenkbuelle/",
+      "hinweis": "Öffentliche Sitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-16-seniorensitzung-moensterboescher-jonge",
+      "name": "Seniorensitzung der KG Mönsterböscher Jonge",
+      "datum": "2027-01-16",
+      "zeit": "14:30",
+      "ort": "Stolberg (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Mönsterböscher Jonge",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://karnevalskomitee-stolberg.de/event/seniorensitzung-der-kg-moensterboescher-jonge/",
+      "hinweis": "Seniorenkarneval. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-16-gala-sitzung-bonneploecker",
+      "name": "GALA-Sitzung des GV De Bonneploecker",
+      "datum": "2027-01-16",
+      "zeit": "20:00",
+      "ort": "Saalbau Kappertz, Aachen",
+      "veranstalter": "GV De Bonneploecker",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://www.aachenerkarneval.de/termine/kostuemsitzung-bonneploecker/",
+      "hinweis": "Gala-Sitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
       "name": "Kostümsitzung der KG ULK Jülich",
       "datum": "2027-01-17",
@@ -341,6 +397,20 @@
       "quelle": "https://www.ulk-hehlrath.de/veranstaltungen/damensitzung-2027",
       "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-20-sitzung-mkv-kaffee-und-kuchen",
+      "name": "Karnevalssitzung des MKV mit Kaffee und Kuchen",
+      "datum": "2027-01-20",
+      "zeit": "",
+      "ort": "Mönchengladbach (Saal für 2027 nicht genannt)",
+      "veranstalter": "Mönchengladbacher Karnevals-Verband mit KG Alles onger ene Hoot",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://www.extra-tipp-am-sonntag.de/karneval/tickets-sichern-fuer-kaffeeklatsch-und-karneval_aid-157310783",
+      "hinweis": "Nachmittagssitzung mit Garden und Unterhaltungsprogramm; Auftritt beim MKV anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
     },
     {
       "id": "2027-01-22-heistern-duck-las-showtanzturnier",
@@ -524,6 +594,62 @@
       "gefunden": "2026-12-24"
     },
     {
+      "id": "2027-01-23-kostuemsitzung-nirmer-narrenzunft",
+      "name": "Große Kostümsitzung der KG Nirmer Narrenzunft",
+      "datum": "2027-01-23",
+      "zeit": "19:30",
+      "ort": "Saalbau Kappertz, Aachen",
+      "veranstalter": "KG Nirmer Narrenzunft",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://www.aachenerkarneval.de/termine/gr-kostuemsitzung-nimer-narrenzunft/",
+      "hinweis": "Kostümsitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-23-prunksitzung-burtscheider-lachtauben",
+      "name": "Prunksitzung der KG Burtscheider Lachtauben",
+      "datum": "2027-01-23",
+      "zeit": "19:30",
+      "ort": "Park-Terrassen, Aachen-Burtscheid",
+      "veranstalter": "KG Burtscheider Lachtauben",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://www.aachenerkarneval.de/termine/prunksitzung-lachtauben-2/",
+      "hinweis": "Prunksitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-23-kostuemsitzung-grosse-brander-kg",
+      "name": "Kostümsitzung der Großen Brander KG",
+      "datum": "2027-01-23",
+      "zeit": "19:30",
+      "ort": "Festzelt Gewerbepark Brand, Aachen-Brand",
+      "veranstalter": "Erste Große Brander KG 1954 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://aachen-kalender.de/veranstaltungsort/festzelt-brand-gewerbepark/",
+      "hinweis": "Kostümsitzung im Festzelt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-23-buuresitzung-kg-kick-ens",
+      "name": "Buuresitzung der KG Kick ens",
+      "datum": "2027-01-23",
+      "zeit": "16:00",
+      "ort": "Saal Norbert Gohr, Monschauer Str. 147, Düren-Rölsdorf",
+      "veranstalter": "KG Kick ens e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://kg-kick-ens.de/veranstaltungen/buuresitzung-2027/",
+      "hinweis": "Weitere Termine am 17. und 24.01. (je 11:00). Der Verein hat ein eigenes Männerballett. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
       "id": "2027-01-24-biwak-hueckelhoven",
       "name": "Biwak der Hückelhovener Karnevalsgesellschaft",
       "datum": "2027-01-24",
@@ -550,6 +676,20 @@
       "quelle": "https://www.sueggeratherspaetlese.de/veranstaltungen",
       "hinweis": "Angaben aus Suchauszug. In früheren Jahren mit Showtanz. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-24-seebaeren-sitzung-kg-wenkbuelle",
+      "name": "Seebären-Sitzung der KG Wenkbülle",
+      "datum": "2027-01-24",
+      "zeit": "11:11",
+      "ort": "NEW Box, Am Nordpark 299, Mönchengladbach",
+      "veranstalter": "KG Wenkbülle e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://wenkbuelle.de/vorbestellung-seebaren-sitzung-2027/",
+      "hinweis": "Programm mit Comedy, Musik und Tanzauftritt; wirkt weitgehend fest gebucht. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
     },
     {
       "id": "2027-01-27-seniorensitzung-dueren",
@@ -606,6 +746,20 @@
       "quelle": "https://eventfrog.de/de/p/fasnacht-fasching-karneval/sitzung/maedchensitzung-2027-7502949681435001457.html",
       "hinweis": "Angaben aus Suchauszug. Im Programm stehen Männerballette und weitere Gasttänzer; Teilnahme beim Verein anfragen.",
       "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-29-6-cordula-cup-langerwehe",
+      "name": "6. Cordula-Cup (Schautanzturnier)",
+      "datum": "2027-01-29",
+      "zeit": "19:00",
+      "ort": "Aula der Europaschule (Gesamtschule) Langerwehe",
+      "veranstalter": "",
+      "art": "Turnier",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://oazis.app/en/event/6-cordula-cup",
+      "hinweis": "Eigene Kategorie für Männerschautanzgruppen, keine Tänzer unter 16. Quellen nennen 19:00 bzw. 19:30 Uhr; Veranstalter, Startgebühr und Anmeldeschluss nicht gefunden. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
     },
     {
       "id": "2027-01-30-sitzungsparty-moenchengladbach",
@@ -718,6 +872,34 @@
       "quelle": "https://www.wir-sind-alsdorf.de/event/kostuemsitzung-mit-kaffee-und-kuchen-der-kg-prinzengarde-alsdorf/",
       "hinweis": "Angaben aus Suchauszug. Laut Quelle ohne bezahlte Künstler. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-31-herrensitzung-kg-horbacher-freunde",
+      "name": "Herrensitzung der KG Horbacher Freunde",
+      "datum": "2027-01-31",
+      "zeit": "11:00",
+      "ort": "Saalbau Bosten, Horbacher Straße 332, Aachen-Horbach",
+      "veranstalter": "KG Horbacher Freunde 1998 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://www.aachenerkarneval.de/termine/herren-sitzung-horbacher-freunde/",
+      "hinweis": "Herrensitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-31-herrensitzung-kg-derichsweiler",
+      "name": "Herrensitzung der KG Blau-Weiße Sterne Derichsweiler",
+      "datum": "2027-01-31",
+      "zeit": "11:11",
+      "ort": "Zelt auf dem Martinusplatz, Düren-Derichsweiler",
+      "veranstalter": "KG Blau-Weiße Sterne Derichsweiler 1957 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://kg-derichsweiler.de/",
+      "hinweis": "Herrensitzung im Festzelt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
+      "gefunden": "2026-12-25"
     },
     {
       "id": "2027-02-05-jeck-op-em-land-niederaussem",
