@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2026-12-25",
+    "letzterLauf": "2026-12-26",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: 1 neues (Cordula-Cup Langerwehe); sonst nur weit entfernte oder BDK-Turniere (Grenzland-Tanzturnier Düren). Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. Sitzungen am 03.01. mit festem Starprogramm (Brander Stiere, Oberembt), Partys, Kindersitzungen, Proklamationen, Kölner Termine und Unbelegtes (z. B. Festzelt Baesweiler)."
+    "notiz": "Turniere: nichts Neues; nicht aufgenommen Heinsberger Freundschaftsturnier Karken (14.02., Männerballett-Kategorie nicht belegt) und BDK-/weit entfernte Turniere. Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. Partys, Kindersitzungen und unklar Belegtes (Wassenberg, Übach-Palenberg, Zülpich 15./16.01.)."
   },
   "funde": [
     {
@@ -92,6 +92,20 @@
       "gefunden": "2026-12-25"
     },
     {
+      "id": "2027-01-09-damensitzung-venroder-wenk",
+      "name": "Damensitzung der KG Venroder Wenk",
+      "datum": "2027-01-09",
+      "zeit": "14:00",
+      "ort": "Erkelenz-Venrath",
+      "veranstalter": "KG Venroder Wenk",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://heinsberg-magazin.de/2026/09/12/venroder-wenk-stellt-tollitaeten-vor-und-freut-sich-auf-eine-kurze-aber-schoene-session/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Öffentliche Damensitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
+    },
+    {
       "id": "2027-01-10-herrensitzung-venroder-wenk",
       "name": "Herrensitzung der KG Venroder Wenk",
       "datum": "2027-01-10",
@@ -104,6 +118,20 @@
       "quelle": "https://www.regioactive.de/events/16272/erkelenz/veranstaltungen-party-konzerte",
       "hinweis": "Herrensitzung laut Veranstaltungskalender (Uhrzeit nur dort genannt, bitte prüfen). Ob Gastgruppen auftreten, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-17"
+    },
+    {
+      "id": "2027-01-13-prunksitzung-jecke-schupos",
+      "name": "Prunksitzung 50 Jahre KG Jecke Schupos",
+      "datum": "2027-01-13",
+      "zeit": "19:00",
+      "ort": "Bürgerhaus Quadrath-Ichendorf, Bergheim",
+      "veranstalter": "KG Jecke Schupos von 1977 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://festkomitee-bergheim.de/event/prunksitzung-der-kg-jecke-schupos-von-1977-e-v-2/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Jubiläumssitzung an einem Mittwoch, Eintritt 40 €. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
     },
     {
       "id": "2027-01-14-prunk-kostuemsitzung-schwarz-gold-kerpen",
@@ -369,6 +397,62 @@
       "quelle": "https://www.aachenerkarneval.de/termine/kostuemsitzung-bonneploecker/",
       "hinweis": "Gala-Sitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
       "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-16-kostuemsitzung-niederzier",
+      "name": "Kostümsitzung der KG Fidelio Niederzier",
+      "datum": "2027-01-16",
+      "zeit": "16:45",
+      "ort": "Aula der Gesamtschule Niederzier",
+      "veranstalter": "KG Fidelio Niederzier (mit KG Frohsinn Oberzier)",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://www.fidelio-niederzier.de/termine/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Laut Suchauszug ausverkauft, das Programm steht vermutlich schon. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-16-kostuemsitzung-katzkoepp-katzem",
+      "name": "Kostümsitzung der KG Katzeköpp Katzem",
+      "datum": "2027-01-16",
+      "zeit": "20:00",
+      "ort": "Bürgersaal Katzem, Erkelenz",
+      "veranstalter": "KG Katzeköpp 1857 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 20,
+      "gebuehr": "",
+      "quelle": "https://katzekoepp.de/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Uhrzeit laut Veranstaltungskalender; die Vereinsseite ist teils veraltet. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-16-prunksitzung-inden",
+      "name": "Prunksitzung in Inden",
+      "datum": "2027-01-16",
+      "zeit": "17:00",
+      "ort": "Festzelt auf dem Driesch, Inden",
+      "veranstalter": "laut DN-News-Terminübersicht",
+      "art": "Gastauftritt",
+      "fahrzeit": 20,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Verein im Auszug nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-16-sitzung-ahle-schlupp-kreuzau",
+      "name": "1. große Sitzung der KG Ahle Schlupp",
+      "datum": "2027-01-16",
+      "zeit": "19:00",
+      "ort": "Kreuzau (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Ahle Schlupp Kreuzau",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Große Sitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
     },
     {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
@@ -650,6 +734,34 @@
       "gefunden": "2026-12-25"
     },
     {
+      "id": "2027-01-23-sitzung-ahle-schlupp-kreuzau",
+      "name": "2. große Sitzung der KG Ahle Schlupp",
+      "datum": "2027-01-23",
+      "zeit": "19:00",
+      "ort": "Kreuzau (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Ahle Schlupp Kreuzau",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Große Sitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-23-kostuemsitzung-drove",
+      "name": "Kostümsitzung der KG Löstige Jrömmele Drove",
+      "datum": "2027-01-23",
+      "zeit": "",
+      "ort": "Kreuzau-Drove",
+      "veranstalter": "KG Löstige Jrömmele Drove",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Öffentliche Kostümsitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
+    },
+    {
       "id": "2027-01-24-biwak-hueckelhoven",
       "name": "Biwak der Hückelhovener Karnevalsgesellschaft",
       "datum": "2027-01-24",
@@ -706,6 +818,20 @@
       "gefunden": "2026-12-24"
     },
     {
+      "id": "2027-01-28-damensitzung-jonge-vom-berg",
+      "name": "Damensitzung der KG Jonge vom Berg",
+      "datum": "2027-01-28",
+      "zeit": "15:00",
+      "ort": "Festzelt Schützenplatz, Merzenich",
+      "veranstalter": "KG Jonge vom Berg",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Donnerstagnachmittag. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
+    },
+    {
       "id": "2027-01-29-sitzung-gkv-geilenkirchen",
       "name": "Karnevalssitzung des GKV Geilenkirchen",
       "datum": "2027-01-29",
@@ -760,6 +886,20 @@
       "quelle": "https://oazis.app/en/event/6-cordula-cup",
       "hinweis": "Eigene Kategorie für Männerschautanzgruppen, keine Tänzer unter 16. Quellen nennen 19:00 bzw. 19:30 Uhr; Veranstalter, Startgebühr und Anmeldeschluss nicht gefunden. Angaben aus Suchauszug, bitte prüfen.",
       "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-29-prunksitzung-holzpoeze-jonge",
+      "name": "Prunksitzung der KG Holzpoeze Jonge Düren",
+      "datum": "2027-01-29",
+      "zeit": "19:30",
+      "ort": "Dorint Hotel, Düren",
+      "veranstalter": "KG Holzpoeze Jonge Düren",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://holzpoeze-jonge.de/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Öffentliche Prunksitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
     },
     {
       "id": "2027-01-30-sitzungsparty-moenchengladbach",
@@ -830,6 +970,20 @@
       "quelle": "https://www.bruderschaft-neuenhausen.de/kalender/kategorie/bruderschafts-veranstaltung/",
       "hinweis": "Angaben aus Suchauszug; Veranstalter und Programm nicht näher genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-30-wilde-weiber-sitzung-dremmen",
+      "name": "Wilde-Weiber-Sitzung der KG Drömmer Hahne",
+      "datum": "2027-01-30",
+      "zeit": "19:11",
+      "ort": "Festzelt Sebastianusstraße, Heinsberg-Dremmen",
+      "veranstalter": "KG Drömmer Hahne e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://droemmer-hahne.de/fahrplan-fuer-die-session-2026-27/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Die Vereinsseite nennt laut Auszug auch abweichend den 31.01. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-26"
     },
     {
       "id": "2027-01-31-herrensitzung-dueren",
