@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2026-12-26",
+    "letzterLauf": "2026-12-27",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: nichts Neues; nicht aufgenommen Heinsberger Freundschaftsturnier Karken (14.02., Männerballett-Kategorie nicht belegt) und BDK-/weit entfernte Turniere. Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. Partys, Kindersitzungen und unklar Belegtes (Wassenberg, Übach-Palenberg, Zülpich 15./16.01.)."
+    "notiz": "Turniere: nichts Neues in der Region gefunden. Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. Partys (Baesweiler 06.01., Kerpen 06.02., Langerwehe 05.02.) und unklar Belegtes (Übach-Palenberg 16.01. und Ende Januar, Zülpich 15./16.01.)."
   },
   "funde": [
     {
@@ -1095,6 +1095,34 @@
       "quelle": "https://www.eventim-light.com/de/a/63e0e3fc0001013eafdf0b59/e/6970c75610c87e2a2fc41a28?lang=de",
       "hinweis": "Programm laut Ticketseite noch in Planung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-02-06-kostuemsitzung-prinzengarde-alsdorf",
+      "name": "Große Kostümsitzung mit After-Show-Party der KG Prinzengarde Alsdorf",
+      "datum": "2027-02-06",
+      "zeit": "18:00",
+      "ort": "Stadthalle Alsdorf",
+      "veranstalter": "KG Prinzengarde Alsdorf 1950 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://www.prinzengarde-alsdorf.de/?page_id=10",
+      "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-27"
+    },
+    {
+      "id": "2027-02-06-kostuemsitzung-kg-neuwerk",
+      "name": "Kostümsitzung der KG Uehllöeker Neuwerk",
+      "datum": "2027-02-06",
+      "zeit": "",
+      "ort": "Mönchengladbach-Neuwerk (Saal für 2027 nicht genannt)",
+      "veranstalter": "KG Uehllöeker Neuwerk 1936 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://www.kg-neuwerk.de/",
+      "hinweis": "Angaben aus Suchauszug, Programm laut Verein unter Vorbehalt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-27"
     },
     {
       "id": "2027-02-07-kostuemsitzung-venroder-wenk",
