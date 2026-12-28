@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2026-12-27",
+    "letzterLauf": "2026-12-28",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: nichts Neues in der Region gefunden. Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. Partys (Baesweiler 06.01., Kerpen 06.02., Langerwehe 05.02.) und unklar Belegtes (Übach-Palenberg 16.01. und Ende Januar, Zülpich 15./16.01.)."
+    "notiz": "Turniere: ein neuer Treffer (Euskirchen, 16.01.); das Grenzland-Tanzturnier Düren ist ein reines Verbandsturnier. Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. reine Partys (Jüchen, Grevenbroich, Erkelenz), Rochusfrauen Jülich (31.01./01.02.), Bürvenich (16.01., Ort unklar) und Effeld (29.01., Angaben zu dünn)."
   },
   "funde": [
     {
@@ -19,6 +19,20 @@
       "quelle": "https://kg-vicht.de/",
       "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-24"
+    },
+    {
+      "id": "2027-01-08-ladies-night-mersch-pattern",
+      "name": "Ladies Night (Showtanzturnier) der KG Bretzelbäckere",
+      "datum": "2027-01-08",
+      "zeit": "19:00",
+      "ort": "Kulturmuschel im Brückenkopfpark, Jülich",
+      "veranstalter": "KG Bretzelbäckere Mersch-Pattern",
+      "art": "Gastauftritt",
+      "fahrzeit": 10,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Showtanzturnier für Damengruppen; früher traten auch Männerballetts außer Konkurrenz auf. Kurzfristig beim Verein anfragen (info@kg-bretzelbaeckere.de).",
+      "gefunden": "2026-12-28"
     },
     {
       "id": "2027-01-09-maennerballett-rurich",
@@ -104,6 +118,48 @@
       "quelle": "https://heinsberg-magazin.de/2026/09/12/venroder-wenk-stellt-tollitaeten-vor-und-freut-sich-auf-eine-kurze-aber-schoene-session/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Öffentliche Damensitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-09-galasitzung-karken",
+      "name": "Galasitzung in Karken",
+      "datum": "2027-01-09",
+      "zeit": "",
+      "ort": "Bürgerhalle Karken, Heinsberg",
+      "veranstalter": "laut Veranstaltungsliste HeinsApp (Verein im Auszug nicht genannt)",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://heinsapp.de/events",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-09-sitzung-karnevalsfreunde-bedburg-rath",
+      "name": "Große Sitzung der Karnevalsfreunde Bedburg-Rath",
+      "datum": "2027-01-09",
+      "zeit": "",
+      "ort": "Bedburg-Rath (Saal im Auszug nicht genannt)",
+      "veranstalter": "Karnevalsfreunde Bedburg-Rath 1971 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://www.bedburger-karneval.de/termine/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-09-auftaktsitzung-akc-turmschwalben",
+      "name": "Auftakt-/Kostümsitzung der Turmschwalben Aachen",
+      "datum": "2027-01-09",
+      "zeit": "19:00",
+      "ort": "Pfarrheim St. Katharina, Aachen",
+      "veranstalter": "AKC Turmschwalben Aachen",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://www.freunde-forum.de/veranstaltungen/kostuemsitzung-turmschwalben-2027/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Kleinerer Saal. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
     },
     {
       "id": "2027-01-10-herrensitzung-venroder-wenk",
@@ -201,6 +257,20 @@
       "quelle": "https://www.ulk-hehlrath.de/veranstaltungen/1-kostuemsitzung-2027",
       "hinweis": "Angaben aus Suchauszug. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-01-15-sitzung-prinzengarde-zuelpich-freitag",
+      "name": "Sitzung der Prinzengarde Zülpich (1. Abend)",
+      "datum": "2027-01-15",
+      "zeit": "",
+      "ort": "Forum Zülpich",
+      "veranstalter": "Prinzengarde Zülpich 1910 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://prinzengarde-zuelpich.de/veranstaltungen/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Saalveranstaltung des Vereins. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
     },
     {
       "id": "2027-01-16-kostuemsitzung-baermer-sandhase",
@@ -455,6 +525,34 @@
       "gefunden": "2026-12-26"
     },
     {
+      "id": "2027-01-16-maennerballettwettstreit-kg-nubbel",
+      "name": "5. Männerballettwettstreit der KG Nubbel",
+      "datum": "2027-01-16",
+      "zeit": "19:00",
+      "ort": "Dorfgemeinschaftshaus und Sporthalle, Feldgartenstr. 52-54, Euskirchen",
+      "veranstalter": "KG Nubbel 2011 e.V.",
+      "art": "Turnier",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://kg-nubbel.de/veranstaltung/maennerballettwettstreit/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Anmeldeschluss nicht bekannt, bei info@kg-nubbel.de anfragen. Gleicher Abend wie das Turnier in Güsten.",
+      "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-16-sitzung-prinzengarde-zuelpich-samstag",
+      "name": "Sitzung der Prinzengarde Zülpich (2. Abend)",
+      "datum": "2027-01-16",
+      "zeit": "",
+      "ort": "Forum Zülpich",
+      "veranstalter": "Prinzengarde Zülpich 1910 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://prinzengarde-zuelpich.de/veranstaltungen/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Saalveranstaltung des Vereins. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
+    },
+    {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
       "name": "Kostümsitzung der KG ULK Jülich",
       "datum": "2027-01-17",
@@ -497,6 +595,20 @@
       "gefunden": "2026-12-25"
     },
     {
+      "id": "2027-01-21-seniorennachmittag-prinzengilde-bergrath",
+      "name": "Seniorennachmittag der KG Prinzengilde Bergrath",
+      "datum": "2027-01-21",
+      "zeit": "15:00",
+      "ort": "Pfarrsaal Bergrath, Eschweiler",
+      "veranstalter": "KG Prinzengilde 1947 Eschweiler-Bergrath e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://www.eschweiler.de/kalender/veranstalter/gemeldete-veranstaltungen/2027-01-21-seniorennachmittag-der-kg-prinzengilde-1947-eschweiler-bergrath-e.v./",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Donnerstagnachmittag. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
+    },
+    {
       "id": "2027-01-22-heistern-duck-las-showtanzturnier",
       "art": "Turnier",
       "datum": "2027-01-22",
@@ -537,6 +649,20 @@
       "quelle": "https://magicgirls.info/regionen/kreis-dueren/",
       "hinweis": "Termin stammt von der Seite einer dort auftretenden Showtanzgruppe; Halle und Beginn nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-01-22-karnevalsshow-saeffelen",
+      "name": "Karnevalsshow Saeffelen",
+      "datum": "2027-01-22",
+      "zeit": "19:10",
+      "ort": "Dorfsaal Saeffelen, Selfkant",
+      "veranstalter": "laut Veranstaltungsliste seratella (Verein im Auszug nicht genannt)",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://seratella.de/veranstaltungen/nordrhein-westfalen/karnevalsshow-saeffelen-2b9dd00bee3c",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
     },
     {
       "art": "Gastauftritt",
@@ -804,6 +930,20 @@
       "gefunden": "2026-12-25"
     },
     {
+      "id": "2027-01-24-herrensitzung-schwarz-gold-odenkirchen",
+      "name": "Herrensitzung Schwarz-Gold Odenkirchen",
+      "datum": "2027-01-24",
+      "zeit": "11:11",
+      "ort": "Burggrafenhalle, Mönchengladbach-Odenkirchen",
+      "veranstalter": "Karnevalsfreunde Schwarz-Gold Odenkirchen",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://www.sgo-herrensitzung.de/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Einlass 10:00 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
+    },
+    {
       "id": "2027-01-27-seniorensitzung-dueren",
       "name": "Seniorensitzung im Haus der Stadt Düren",
       "datum": "2027-01-27",
@@ -1054,6 +1194,48 @@
       "quelle": "https://kg-derichsweiler.de/",
       "hinweis": "Herrensitzung im Festzelt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen. Angaben aus Suchauszug, bitte prüfen.",
       "gefunden": "2026-12-25"
+    },
+    {
+      "id": "2027-01-31-rittersitzung-bedburger-ritter",
+      "name": "Große Rittersitzung der KG Bedburger Ritter",
+      "datum": "2027-01-31",
+      "zeit": "",
+      "ort": "Bedburg (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Bedburger Ritter „Em Ulk“ von 1937 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://www.bedburger-karneval.de/termine/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-31-herrensitzung-uehlloeeker-neuwerk",
+      "name": "Herrensitzung der KG Uehllöeker Neuwerk",
+      "datum": "2027-01-31",
+      "zeit": "11:00",
+      "ort": "Krahnendonkhalle, Mönchengladbach-Neuwerk",
+      "veranstalter": "KG Uehllöeker Neuwerk 1936 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 50,
+      "gebuehr": "",
+      "quelle": "https://allevents.in/m%C3%B6nchengladbach/herrensitzung-2027/200029786896743",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-02-04-sitzung-kg-gemuetlichkeit-dom-esch",
+      "name": "Sitzung der KG Gemütlichkeit Dom-Esch",
+      "datum": "2027-02-04",
+      "zeit": "",
+      "ort": "Festhalle Dom-Esch, Euskirchen",
+      "veranstalter": "KG Gemütlichkeit Dom-Esch",
+      "art": "Gastauftritt",
+      "fahrzeit": 60,
+      "gebuehr": "",
+      "quelle": "https://magicgirls.info/event/sitzung-der-kg-gemuetlichkeit-dom-esch-2027/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Weiberfastnacht; laut Quelle tritt eine externe Showtanzgruppe auf. An der Grenze der Fahrzeit. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-28"
     },
     {
       "id": "2027-02-05-jeck-op-em-land-niederaussem",
