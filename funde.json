@@ -1,11 +1,25 @@
 {
   "status": {
-    "letzterLauf": "2026-12-28",
+    "letzterLauf": "2026-12-29",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: ein neuer Treffer (Euskirchen, 16.01.); das Grenzland-Tanzturnier Düren ist ein reines Verbandsturnier. Showact-Möglichkeiten: Angaben aus Suchauszügen (bitte prüfen); nicht aufgenommen u. a. reine Partys (Jüchen, Grevenbroich, Erkelenz), Rochusfrauen Jülich (31.01./01.02.), Bürvenich (16.01., Ort unklar) und Effeld (29.01., Angaben zu dünn)."
+    "notiz": "Turniere: kein neuer Treffer; gefundene Männerballett-Turniere lagen zu weit weg (u. a. Haßloch, Mannheim). Showact-Möglichkeiten: nicht aufgenommen u. a. Jekke-Frauensitzung Übach-Palenberg (Datum unklar), Herrensitzung Titz-Jackerath (vermutlich veraltet) sowie reine Partys und Kindersitzungen."
   },
   "funde": [
+    {
+      "id": "2027-01-03-herrensitzung-troeter-poetzer-alsdorf",
+      "name": "Herrensitzung der KG Tröter Pötzer Jonge",
+      "datum": "2027-01-03",
+      "zeit": "11:00",
+      "ort": "Stadthalle Alsdorf",
+      "veranstalter": "KG Tröter Pötzer Jonge e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://stadthalle-alsdorf.de/veranstaltungen/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Schon am 03.01., sehr kurzfristig. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
+    },
     {
       "id": "2027-01-08-herrensitzung-kg-vicht",
       "name": "Herrensitzung der KG Vicht",
@@ -162,6 +176,20 @@
       "gefunden": "2026-12-28"
     },
     {
+      "id": "2027-01-09-karnevalssitzung-niedermerz",
+      "name": "1. Karnevalssitzung in Niedermerz",
+      "datum": "2027-01-09",
+      "zeit": "19:30",
+      "ort": "Haus des Dorfes, Aldenhoven-Niedermerz",
+      "veranstalter": "nicht genannt",
+      "art": "Gastauftritt",
+      "fahrzeit": 20,
+      "gebuehr": "",
+      "quelle": "https://oazis.app/en/event/1-karnevalssitzung",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Termin nur aus einer Veranstaltungsplattform; der ausrichtende Verein ist nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
+    },
+    {
       "id": "2027-01-10-herrensitzung-venroder-wenk",
       "name": "Herrensitzung der KG Venroder Wenk",
       "datum": "2027-01-10",
@@ -174,6 +202,20 @@
       "quelle": "https://www.regioactive.de/events/16272/erkelenz/veranstaltungen-party-konzerte",
       "hinweis": "Herrensitzung laut Veranstaltungskalender (Uhrzeit nur dort genannt, bitte prüfen). Ob Gastgruppen auftreten, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-17"
+    },
+    {
+      "id": "2027-01-10-fruehschoppen-hkv-heinsberg",
+      "name": "Prinzengarde-Frühschoppen des Heinsberger KV",
+      "datum": "2027-01-10",
+      "zeit": "11:11",
+      "ort": "Stadthalle Heinsberg",
+      "veranstalter": "Heinsberger Karnevalsverein 1913 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://heinsberger-karnevalsverein.de/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
     },
     {
       "id": "2027-01-13-prunksitzung-jecke-schupos",
@@ -271,6 +313,20 @@
       "quelle": "https://prinzengarde-zuelpich.de/veranstaltungen/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Saalveranstaltung des Vereins. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-15-auftaktsitzung-kas-setterich",
+      "name": "Auftaktsitzung in Setterich",
+      "datum": "2027-01-15",
+      "zeit": "19:00",
+      "ort": "Baesweiler-Setterich (Saal im Auszug nicht genannt)",
+      "veranstalter": "Karnevals-Ausschuss Setterich 1979 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://kas-setterich.de/veranstaltungen-kas-setterich/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
     },
     {
       "id": "2027-01-16-kostuemsitzung-baermer-sandhase",
@@ -553,6 +609,34 @@
       "gefunden": "2026-12-28"
     },
     {
+      "id": "2027-01-16-karnevalssitzung-niedermerz-2",
+      "name": "2. Karnevalssitzung in Niedermerz",
+      "datum": "2027-01-16",
+      "zeit": "19:30",
+      "ort": "Haus des Dorfes, Aldenhoven-Niedermerz",
+      "veranstalter": "nicht genannt",
+      "art": "Gastauftritt",
+      "fahrzeit": 20,
+      "gebuehr": "",
+      "quelle": "https://oazis.app/en/event/1-karnevalssitzung",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Termin nur aus einer Veranstaltungsplattform; der ausrichtende Verein ist nicht genannt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
+    },
+    {
+      "id": "2027-01-16-kostuemsitzung-stadtgarde-alsdorf",
+      "name": "Kostümsitzung der KG Stadtgarde Alsdorf",
+      "datum": "2027-01-16",
+      "zeit": "20:11",
+      "ort": "Pfarrheim Ost, Oppelner Str. 2, Alsdorf",
+      "veranstalter": "KG Stadtgarde Alsdorf",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://festkomitee-alsdorf.de/termine-mg.htm",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
+    },
+    {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
       "name": "Kostümsitzung der KG ULK Jülich",
       "datum": "2027-01-17",
@@ -565,6 +649,20 @@
       "quelle": "https://kgulk-juelich.de/termine",
       "hinweis": "Einlass 14:45 Uhr, Vorverkauf läuft; eine andere Vereinsseite nennt 15:50 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-22"
+    },
+    {
+      "id": "2027-01-17-jubilaeums-biwak-buscher-jonge",
+      "name": "Jubiläums-Biwak der KG Buscher Jonge",
+      "datum": "2027-01-17",
+      "zeit": "11:00",
+      "ort": "Castorhaus, Im Brühl 1, Alsdorf",
+      "veranstalter": "KG Buscher Jonge 1971 Alsdorf e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://festkomitee-alsdorf.de/termine-mg.htm",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Jubiläums-Matinee. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
     },
     {
       "id": "2027-01-19-damensitzung-ulk-hehlrath",
@@ -607,6 +705,20 @@
       "quelle": "https://www.eschweiler.de/kalender/veranstalter/gemeldete-veranstaltungen/2027-01-21-seniorennachmittag-der-kg-prinzengilde-1947-eschweiler-bergrath-e.v./",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Donnerstagnachmittag. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-21-damensitzung-maibloemche-lich-steinstrass",
+      "name": "Damensitzung der KG Maiblömche (1. Termin)",
+      "datum": "2027-01-21",
+      "zeit": "",
+      "ort": "Jülich-Lich-Steinstraß (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Maiblömche Lich-Steinstraß",
+      "art": "Gastauftritt",
+      "fahrzeit": 12,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
     },
     {
       "id": "2027-01-22-heistern-duck-las-showtanzturnier",
@@ -663,6 +775,34 @@
       "quelle": "https://seratella.de/veranstaltungen/nordrhein-westfalen/karnevalsshow-saeffelen-2b9dd00bee3c",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-22-damensitzung-maibloemche-lich-steinstrass-2",
+      "name": "Damensitzung der KG Maiblömche (2. Termin)",
+      "datum": "2027-01-22",
+      "zeit": "",
+      "ort": "Jülich-Lich-Steinstraß (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Maiblömche Lich-Steinstraß",
+      "art": "Gastauftritt",
+      "fahrzeit": 12,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
+    },
+    {
+      "id": "2027-01-22-maedchensitzung-troeter-poetzer-alsdorf",
+      "name": "Mädchensitzung der KG Tröter Pötzer Jonge",
+      "datum": "2027-01-22",
+      "zeit": "20:00",
+      "ort": "Stadthalle Alsdorf",
+      "veranstalter": "KG Tröter Pötzer Jonge e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://stadthalle-alsdorf.de/veranstaltungen/kg-troter-potzer-jonge-e-v-madchensitzung-2027",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Beginn je nach Quelle 19:30 oder 20:00 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
     },
     {
       "art": "Gastauftritt",
@@ -886,6 +1026,48 @@
       "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Öffentliche Kostümsitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-23-prunksitzung-ulk-selgersdorf",
+      "name": "Prunksitzung „Jeck in Jülich“ der KG Ulk Selgersdorf",
+      "datum": "2027-01-23",
+      "zeit": "17:00",
+      "ort": "Jülich (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Ulk Selgersdorf",
+      "art": "Gastauftritt",
+      "fahrzeit": 12,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
+    },
+    {
+      "id": "2027-01-23-kostuemsitzung-blaue-funken-alsdorf",
+      "name": "Kostümsitzung der KG Blaue Funken Alsdorf",
+      "datum": "2027-01-23",
+      "zeit": "20:00",
+      "ort": "Kultur- und Bildungszentrum (KuBiZ), Alsdorf",
+      "veranstalter": "KG Blaue Funken Alsdorf",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://festkomitee-alsdorf.de/termine-mg.htm",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
+    },
+    {
+      "id": "2027-01-23-biwak-funkengarde-alsdorf-ofden",
+      "name": "Biwak der KG Funkengarde Alsdorf",
+      "datum": "2027-01-23",
+      "zeit": "16:00",
+      "ort": "Festhalle Ofden, Alsdorf",
+      "veranstalter": "KG Funkengarde Alsdorf 1971 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://festkomitee-alsdorf.de/termine-mg.htm",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Biwak, dort treten oft befreundete Gruppen auf. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
     },
     {
       "id": "2027-01-24-biwak-hueckelhoven",
@@ -1124,6 +1306,20 @@
       "quelle": "https://droemmer-hahne.de/fahrplan-fuer-die-session-2026-27/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Die Vereinsseite nennt laut Auszug auch abweichend den 31.01. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-30-galasitzung-kemper-groene",
+      "name": "Galasitzung der KG Kemper Gröne",
+      "datum": "2027-01-30",
+      "zeit": "19:00",
+      "ort": "Rur-Wurm-Halle, Heinsberg-Kempen",
+      "veranstalter": "KG Kemper Gröne",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://kemper-groene.de/aktuelles/termine/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-29"
     },
     {
       "id": "2027-01-31-herrensitzung-dueren",
