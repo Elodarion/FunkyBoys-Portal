@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2026-12-29",
+    "letzterLauf": "2026-12-30",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: kein neuer Treffer; gefundene Männerballett-Turniere lagen zu weit weg (u. a. Haßloch, Mannheim). Showact-Möglichkeiten: nicht aufgenommen u. a. Jekke-Frauensitzung Übach-Palenberg (Datum unklar), Herrensitzung Titz-Jackerath (vermutlich veraltet) sowie reine Partys und Kindersitzungen."
+    "notiz": "Turniere: nicht aufgenommen u. a. Haßloch, Mannheim und Effeltrich (zu weit) sowie Grenzland-Tanzturnier Düren und VKAG-Turniere (reine Verbandsturniere bzw. keine Männerballett-Kategorie erkennbar). Showact-Möglichkeiten: nicht aufgenommen u. a. Damensitzungen Jüzzenije Plüme (Ort unbelegt) und KG Gemütlichkeit Kerpen (Datum widersprüchlich) sowie reine Partys."
   },
   "funde": [
     {
@@ -19,6 +19,20 @@
       "quelle": "https://stadthalle-alsdorf.de/veranstaltungen/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Schon am 03.01., sehr kurzfristig. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-29"
+    },
+    {
+      "id": "2027-01-03-kostuemsitzung-kg-oberembt",
+      "name": "Kostümsitzung der KG Kluet un Rekelieser Oberembt",
+      "datum": "2027-01-03",
+      "zeit": "16:00",
+      "ort": "Festzelt der KG KuR, Jülicher Str. 19, Elsdorf",
+      "veranstalter": "KG Kluet un Rekelieser Oberembt von 1878 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://www.kg-oberembt.de/events/kostumsitzung-2027",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Schon am 03.01., sehr kurzfristig; laut Programm vor allem bekannte Bühnen-Acts. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-30"
     },
     {
       "id": "2027-01-08-herrensitzung-kg-vicht",
@@ -805,6 +819,34 @@
       "gefunden": "2026-12-29"
     },
     {
+      "id": "2027-01-22-fun-turnier-winden",
+      "name": "Fun-Turnier der KG Wendene Seempött",
+      "datum": "2027-01-22",
+      "zeit": "18:00",
+      "ort": "Turnhalle Winden, Kreuzau-Winden",
+      "veranstalter": "KG Wendene Seempött 1986 e.V.",
+      "art": "Turnier",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://www.kg-schmidt.de/auftritte-kg-schmidt/fun-turnier-winden/",
+      "hinweis": "Termin aus dem Kalender einer teilnehmenden Gruppe (Suchauszug). Ob es eine Männerballett-Kategorie gibt und bis wann man sich anmelden muss, beim Veranstalter erfragen.",
+      "gefunden": "2026-12-30"
+    },
+    {
+      "id": "2027-01-22-frauensitzung-voechter-hennen-waldfeucht",
+      "name": "Frauensitzung der Vöchter Hennen",
+      "datum": "2027-01-22",
+      "zeit": "19:11",
+      "ort": "FORUM32, Brabanter Straße 32, Waldfeucht",
+      "veranstalter": "Vöchter Hennen (Vöchter Karneval)",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://selfkant-online.de/artikel/karneval-in-waldfeucht-2027",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-30"
+    },
+    {
       "art": "Gastauftritt",
       "fahrzeit": 25,
       "gefunden": "2026-11-19",
@@ -1126,6 +1168,20 @@
       "gefunden": "2026-12-28"
     },
     {
+      "id": "2027-01-26-damensitzung-1-wendene-seempoett",
+      "name": "1. Windener Damensitzung",
+      "datum": "2027-01-26",
+      "zeit": "18:00",
+      "ort": "Turnhalle Winden, Kreuzau-Winden",
+      "veranstalter": "KG Wendene Seempött 1986 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://kg-winden.de/termine/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-30"
+    },
+    {
       "id": "2027-01-27-seniorensitzung-dueren",
       "name": "Seniorensitzung im Haus der Stadt Düren",
       "datum": "2027-01-27",
@@ -1152,6 +1208,20 @@
       "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Donnerstagnachmittag. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-28-damensitzung-2-wendene-seempoett",
+      "name": "2. Windener Damensitzung",
+      "datum": "2027-01-28",
+      "zeit": "18:00",
+      "ort": "Turnhalle Winden, Kreuzau-Winden",
+      "veranstalter": "KG Wendene Seempött 1986 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://kg-winden.de/termine/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-30"
     },
     {
       "id": "2027-01-29-sitzung-gkv-geilenkirchen",
@@ -1222,6 +1292,20 @@
       "quelle": "https://holzpoeze-jonge.de/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Öffentliche Prunksitzung. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-26"
+    },
+    {
+      "id": "2027-01-29-damensitzung-kg-derichsweiler",
+      "name": "Damensitzung der KG Blau-Weiße Sterne Derichsweiler",
+      "datum": "2027-01-29",
+      "zeit": "19:00",
+      "ort": "Zelt auf dem Martinusplatz, Düren-Derichsweiler",
+      "veranstalter": "KG Blau-Weiße Sterne Derichsweiler 1957 e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://kg-derichsweiler.de/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-30"
     },
     {
       "id": "2027-01-30-sitzungsparty-moenchengladbach",
@@ -1320,6 +1404,34 @@
       "quelle": "https://kemper-groene.de/aktuelles/termine/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-29"
+    },
+    {
+      "id": "2027-01-30-maennerballett-spass-contest-blessem",
+      "name": "Männerballett Spaß-Contest Erftstadt-Blessem",
+      "datum": "2027-01-30",
+      "zeit": "19:00",
+      "ort": "Festzelt Erftstadt-Blessem",
+      "veranstalter": "nicht genannt (laut Terminliste Herrenballett Hellenthal)",
+      "art": "Turnier",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://www.hb-hellenthal.de/termine/",
+      "hinweis": "Männerballett-Spaßwettbewerb; Termin aus der Terminliste einer teilnehmenden Gruppe (Suchauszug). Veranstalter und Anmeldung noch klären, vermutlich über die KG Blessem.",
+      "gefunden": "2026-12-30"
+    },
+    {
+      "id": "2027-01-30-kappensitzung-1-voechter-waldfeucht",
+      "name": "1. Kappensitzung Vöchter Karneval",
+      "datum": "2027-01-30",
+      "zeit": "19:11",
+      "ort": "FORUM32, Brabanter Straße 32, Waldfeucht",
+      "veranstalter": "Vöchter Karneval Waldfeucht",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://selfkant-online.de/artikel/karneval-in-waldfeucht-2027",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-30"
     },
     {
       "id": "2027-01-31-herrensitzung-dueren",
@@ -1501,6 +1613,20 @@
       "quelle": "https://www.kg-neuwerk.de/",
       "hinweis": "Angaben aus Suchauszug, Programm laut Verein unter Vorbehalt. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-27"
+    },
+    {
+      "id": "2027-02-06-kappensitzung-2-voechter-waldfeucht",
+      "name": "2. Kappensitzung Vöchter Karneval",
+      "datum": "2027-02-06",
+      "zeit": "19:11",
+      "ort": "FORUM32, Brabanter Straße 32, Waldfeucht",
+      "veranstalter": "Vöchter Karneval Waldfeucht",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://selfkant-online.de/artikel/karneval-in-waldfeucht-2027",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Karnevalssamstag. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
+      "gefunden": "2026-12-30"
     },
     {
       "id": "2027-02-07-kostuemsitzung-venroder-wenk",
