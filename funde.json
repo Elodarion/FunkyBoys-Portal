@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2026-12-30",
+    "letzterLauf": "2026-12-31",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: nicht aufgenommen u. a. Haßloch, Mannheim und Effeltrich (zu weit) sowie Grenzland-Tanzturnier Düren und VKAG-Turniere (reine Verbandsturniere bzw. keine Männerballett-Kategorie erkennbar). Showact-Möglichkeiten: nicht aufgenommen u. a. Damensitzungen Jüzzenije Plüme (Ort unbelegt) und KG Gemütlichkeit Kerpen (Datum widersprüchlich) sowie reine Partys."
+    "notiz": "Turniere: kein neues Turnier in Reichweite mit belegtem Datum gefunden (Marktredwitz, Mannheim u. a. zu weit). Showact-Möglichkeiten: nicht aufgenommen u. a. Damensitzung KG Grün-Weiß Bergheim (Siegauenhalle, vermutlich Troisdorf und zu weit), Sitzungen der KG Blau-Gold Weilerswist (Programm mit Profi-Acts) sowie reine Partys."
   },
   "funde": [
     {
@@ -61,6 +61,20 @@
       "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Showtanzturnier für Damengruppen; früher traten auch Männerballetts außer Konkurrenz auf. Kurzfristig beim Verein anfragen (info@kg-bretzelbaeckere.de).",
       "gefunden": "2026-12-28"
+    },
+    {
+      "id": "2027-01-08-maedchensitzung-vettweiss",
+      "name": "Mädchensitzung der KG Vettweiß (1. Termin)",
+      "datum": "2027-01-08",
+      "zeit": "15:00",
+      "ort": "Festzelt „Hölle von Vettweiß“, Vettweiß",
+      "veranstalter": "KG Vettweiß",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://www.kg-vettweiss.de/event/1-maedchensitzung/",
+      "hinweis": "Sitzung im Festzelt, weitere Mädchensitzungen am 12., 13., 14. und 15.01.2027. Ein Auftritt muss beim Verein angefragt werden; das Programm ist vermutlich schon gebucht.",
+      "gefunden": "2026-12-31"
     },
     {
       "id": "2027-01-09-maennerballett-rurich",
@@ -651,6 +665,20 @@
       "gefunden": "2026-12-29"
     },
     {
+      "id": "2027-01-16-kostuemsitzung-brandenberg",
+      "name": "Kostümsitzung der Heed-Hase Brandenberg",
+      "datum": "2027-01-16",
+      "zeit": "20:00",
+      "ort": "Festzelt auf dem Dorfplatz, Hürtgenwald-Brandenberg",
+      "veranstalter": "Heed-Hase Brandenberg",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Öffentliche Kostümsitzung laut Karnevalsübersicht von DN-News. Ob Gastgruppen auftreten können, muss beim Verein angefragt werden.",
+      "gefunden": "2026-12-31"
+    },
+    {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
       "name": "Kostümsitzung der KG ULK Jülich",
       "datum": "2027-01-17",
@@ -677,6 +705,20 @@
       "quelle": "https://festkomitee-alsdorf.de/termine-mg.htm",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Jubiläums-Matinee. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-29"
+    },
+    {
+      "id": "2027-01-17-buuresitzung-kick-ens",
+      "name": "Buuresitzung der KG Kick ens (1. Termin)",
+      "datum": "2027-01-17",
+      "zeit": "",
+      "ort": "Düren-Rölsdorf (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Kick ens e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 25,
+      "gebuehr": "",
+      "quelle": "https://kg-kick-ens.de/abteilungen/maennerballett/",
+      "hinweis": "Karnevalssitzung eines Vereins mit eigenem Männerballett, zweiter Termin am 23.01.2027. Ein Gastauftritt muss beim Verein angefragt werden.",
+      "gefunden": "2026-12-31"
     },
     {
       "id": "2027-01-19-damensitzung-ulk-hehlrath",
@@ -845,6 +887,20 @@
       "quelle": "https://selfkant-online.de/artikel/karneval-in-waldfeucht-2027",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-30"
+    },
+    {
+      "id": "2027-01-22-kostuemsitzung-metternich",
+      "name": "Kostümsitzung der KG Blau-Weiß Metternich",
+      "datum": "2027-01-22",
+      "zeit": "",
+      "ort": "Festzelt, Weilerswist-Metternich",
+      "veranstalter": "KG Blau-Weiß Metternich 1956",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://magicgirls.info/event/kostuemsitzung-der-kg-blau-weiss-metternich-am-22-01-2027/",
+      "hinweis": "Sitzung mit Programm; die Quelle ist die Terminseite einer auftretenden Showtanzgruppe. Ein Auftritt muss beim Verein angefragt werden.",
+      "gefunden": "2026-12-31"
     },
     {
       "art": "Gastauftritt",
