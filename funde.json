@@ -1,9 +1,9 @@
 {
   "status": {
-    "letzterLauf": "2027-01-01",
+    "letzterLauf": "2027-01-02",
     "startort": "Jülich-Güsten",
     "maxMinuten": 60,
-    "notiz": "Turniere: kein neues Turnier in Reichweite mit belegtem Datum gefunden (Nidderau, Seligenstadt, Mannheim u. a. zu weit). Showact-Möglichkeiten: nicht aufgenommen u. a. reine Partys (Gierath, Golzheim, Niederzier, ÜPKG im Outbaix), Seniorensitzung der KG Kick ens im Seniorenstift und Jeck Pot Wickrath (unklar, ob öffentlich)."
+    "notiz": "Turniere: kein neues Turnier in Reichweite mit belegtem Datum gefunden (Haßloch, Effeltrich, Mannheim zu weit). Showact-Möglichkeiten: nicht aufgenommen u. a. reine Partys, Kindersitzungen, KG Vicht „Jeck op de Veet“ (Art unklar) und die Prinzenproklamation Mausbach; viele Detailseiten waren nicht abrufbar, neue Treffer beruhen auf Suchauszügen."
   },
   "funde": [
     {
@@ -103,6 +103,20 @@
       "quelle": "https://www.xn--die-grfin-02a.eu/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Queere Karnevalssitzung, zweiter Abend am 09.01.2027. Ob Gastgruppen auftreten können, beim Veranstalter anfragen.",
       "gefunden": "2027-01-01"
+    },
+    {
+      "id": "2027-01-08-prunksitzung-kv-vlatten",
+      "name": "Prunksitzung des KV Vlatten",
+      "datum": "2027-01-08",
+      "zeit": "",
+      "ort": "Vlatten (Heimbach), Saal im Auszug nicht genannt",
+      "veranstalter": "KV Vlatten",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Sehr kurzfristig. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
     },
     {
       "id": "2027-01-09-maennerballett-rurich",
@@ -735,6 +749,20 @@
       "gefunden": "2027-01-01"
     },
     {
+      "id": "2027-01-16-kappensitzung-torrausch-hasenfeld",
+      "name": "Kappensitzung der KG Torrausch Hasenfeld",
+      "datum": "2027-01-16",
+      "zeit": "18:30",
+      "ort": "Schützenhof Schmidt, Nideggen-Schmidt",
+      "veranstalter": "KG Torrausch Hasenfeld",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
       "id": "2027-01-17-kostuemsitzung-ulk-juelich",
       "name": "Kostümsitzung der KG ULK Jülich",
       "datum": "2027-01-17",
@@ -1224,6 +1252,48 @@
       "gefunden": "2026-12-29"
     },
     {
+      "id": "2027-01-23-abendsitzung-papageie-ederen",
+      "name": "Abendsitzung der KG Grün-Gelbe Papageie Ederen",
+      "datum": "2027-01-23",
+      "zeit": "17:00",
+      "ort": "Bürgerhalle Ederen, Linnich-Ederen",
+      "veranstalter": "KG Grün-Gelbe Papageie Ederen",
+      "art": "Gastauftritt",
+      "fahrzeit": 20,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
+      "id": "2027-01-23-grosse-sitzung-loetzige-doetzje-thum",
+      "name": "Große Sitzung der Lötzige Dötzje Thum",
+      "datum": "2027-01-23",
+      "zeit": "19:11",
+      "ort": "Kreuzau-Thum (Saal im Auszug nicht genannt)",
+      "veranstalter": "Lötzige Dötzje Thum",
+      "art": "Gastauftritt",
+      "fahrzeit": 40,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
+      "id": "2027-01-23-prunksitzung-loestige-moescheme",
+      "name": "Prunksitzung der KG Löstige Möscheme",
+      "datum": "2027-01-23",
+      "zeit": "",
+      "ort": "Vettweiß-Müddersheim (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Löstige Möscheme Müddersheim",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
       "id": "2027-01-24-biwak-hueckelhoven",
       "name": "Biwak der Hückelhovener Karnevalsgesellschaft",
       "datum": "2027-01-24",
@@ -1434,6 +1504,20 @@
       "gefunden": "2027-01-01"
     },
     {
+      "id": "2027-01-29-damensitzung-kv-vlatten",
+      "name": "Damensitzung des KV Vlatten",
+      "datum": "2027-01-29",
+      "zeit": "",
+      "ort": "Vlatten (Heimbach), Saal im Auszug nicht genannt",
+      "veranstalter": "KV Vlatten",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Die Quelle nennt Herren- und Damensitzung am 22. und 29. Januar. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
       "id": "2027-01-30-sitzungsparty-moenchengladbach",
       "name": "Sitzungsparty Festzelt Birkmannsweg",
       "datum": "2027-01-30",
@@ -1574,6 +1658,62 @@
       "gefunden": "2027-01-01"
     },
     {
+      "id": "2027-01-30-sitzung-holzweiler",
+      "name": "Karnevalssitzung in Holzweiler",
+      "datum": "2027-01-30",
+      "zeit": "19:30",
+      "ort": "Turnhalle Holzweiler, Erkelenz-Holzweiler",
+      "veranstalter": "nicht genannt (laut Tourliste eines Gastkünstlers)",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://johndoyle.de/termine",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Beginn in den Suchauszügen nicht ganz eindeutig; Veranstalter klären. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
+      "id": "2027-01-30-sitzung-wegberg-turnhalle-grundschule",
+      "name": "Karnevalsveranstaltung in der Turnhalle-Grundschule Wegberg",
+      "datum": "2027-01-30",
+      "zeit": "20:30",
+      "ort": "Turnhalle-Grundschule, Wegberg",
+      "veranstalter": "nicht genannt (laut Tourliste eines Gastkünstlers)",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://johndoyle.de/termine",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. 20:30 ist möglicherweise die Auftrittszeit des Künstlers; Veranstalter klären. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
+      "id": "2027-01-30-kostuemsitzung-schmedter-grielaeaecher",
+      "name": "Kostümsitzung der KG Schmedter Grieläächer",
+      "datum": "2027-01-30",
+      "zeit": "20:00",
+      "ort": "Schützenhof Schmidt, Nideggen-Schmidt",
+      "veranstalter": "KG Schmedter Grieläächer",
+      "art": "Gastauftritt",
+      "fahrzeit": 55,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
+      "id": "2027-01-30-karnevalssitzung-girbelsrath",
+      "name": "Karnevalssitzung der Karnevals- und Bühnenfreunde Girbelsrath",
+      "datum": "2027-01-30",
+      "zeit": "19:11",
+      "ort": "Maarhalle, Merzenich-Girbelsrath",
+      "veranstalter": "Karnevals- und Bühnenfreunde Girbelsrath",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
       "id": "2027-01-31-herrensitzung-dueren",
       "name": "Herrensitzung in Düren",
       "datum": "2027-01-31",
@@ -1672,6 +1812,20 @@
       "gefunden": "2026-12-28"
     },
     {
+      "id": "2027-01-31-sonntagssitzung-ahle-schlupp",
+      "name": "Sonntagssitzung der KG Ahle Schlupp",
+      "datum": "2027-01-31",
+      "zeit": "",
+      "ort": "Kreuzau (Saal im Auszug nicht genannt)",
+      "veranstalter": "KG Ahle Schlupp Kreuzau",
+      "art": "Gastauftritt",
+      "fahrzeit": 35,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
+    },
+    {
       "id": "2027-02-04-sitzung-kg-gemuetlichkeit-dom-esch",
       "name": "Sitzung der KG Gemütlichkeit Dom-Esch",
       "datum": "2027-02-04",
@@ -1712,6 +1866,20 @@
       "quelle": "https://kemper-groene.de/aktuelles/termine/",
       "hinweis": "Angaben aus Suchauszug, bitte prüfen. Karnevalsabend eines Vereins mit eigenen Showtanzgruppen. Gastauftritt erst beim Verein anfragen.",
       "gefunden": "2027-01-01"
+    },
+    {
+      "id": "2027-02-05-besensitzung-ka-ge-hei-heistern",
+      "name": "Besensitzung der Ka-Ge-Hei Heistern",
+      "datum": "2027-02-05",
+      "zeit": "",
+      "ort": "Langerwehe-Heistern",
+      "veranstalter": "Ka-Ge-Hei e.V.",
+      "art": "Gastauftritt",
+      "fahrzeit": 30,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Art des Programms nicht genannt. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
     },
     {
       "art": "Gastauftritt",
@@ -1809,6 +1977,20 @@
       "quelle": "https://www.sonn-maenn.de/veranstaltung/karnevalssitzung-2027/",
       "hinweis": "Angaben aus Suchauszug. Einlass 18 Uhr. Ob Gastgruppen auftreten können, müsstet ihr beim Verein anfragen.",
       "gefunden": "2026-12-23"
+    },
+    {
+      "id": "2027-02-07-karnevalssitzung-besenbinderzunft-kleinhau",
+      "name": "Karnevalssitzung der Besenbinderzunft Kleinhau",
+      "datum": "2027-02-07",
+      "zeit": "19:11",
+      "ort": "Sekundarschule Kleinhau, Hürtgenwald",
+      "veranstalter": "Besenbinderzunft Kleinhau",
+      "art": "Gastauftritt",
+      "fahrzeit": 45,
+      "gebuehr": "",
+      "quelle": "https://dn-news.de/dueren-kreis/2026/10/27/karneval-2026-27-wo-kann-man-im-kreis-dueren-feiern/",
+      "hinweis": "Angaben aus Suchauszug, bitte prüfen. Gastauftritt erst beim Verein anfragen.",
+      "gefunden": "2027-01-02"
     },
     {
       "art": "Gastauftritt",
